@@ -548,7 +548,7 @@
       "where_published": "In PLDI 2025: ACM SIGPLAN International Conference on Programming Language Design and Implementation",
       "pdf_url": "pdfs/2025-pldi-daenerys.pdf",
       "other_urls": [
-        { "name": "website", "url": "https://plv.mpi-sws.org/iris-daenerys/" }
+        { "name": "Website", "url": "https://plv.mpi-sws.org/iris-daenerys/" }
       ],
       "awards": [
         "PLDI 2025 Distinguished Paper Award"
@@ -565,7 +565,7 @@
       "where_published": "In PLDI 2025: ACM SIGPLAN International Conference on Programming Language Design and Implementation",
       "pdf_url": "pdfs/2025-pldi-treeborrows.pdf",
       "other_urls": [
-        { "name": "website", "url": "https://plf.inf.ethz.ch/research/pldi25-tree-borrows.html" }
+        { "name": "Website", "url": "https://plf.inf.ethz.ch/research/pldi25-tree-borrows.html" }
       ],
       "awards": [
         "PLDI 2025 Distinguished Paper Award"
@@ -585,7 +585,7 @@
       "where_published": "In PLDI 2025: ACM SIGPLAN International Conference on Programming Language Design and Implementation",
       "pdf_url": "pdfs/2025-pldi-refinedprosa.pdf",
       "other_urls": [
-        { "name": "website", "url": "https://plv.mpi-sws.org/refinedprosa/" }
+        { "name": "Website", "url": "https://plv.mpi-sws.org/refinedprosa/" }
       ]
     },
     {
@@ -683,7 +683,7 @@
       "where_published": "In POPL 2025: ACM SIGPLAN Symposium on Principles of Programming Languages",
       "pdf_url": "https://research.ralfj.de/papers/2025-popl-itree-program-logic.pdf",
       "other_urls": [
-        { "name": "website", "url": "https://plf.inf.ethz.ch/research/popl25-itree-program-logic.html" }
+        { "name": "Website", "url": "https://plf.inf.ethz.ch/research/popl25-itree-program-logic.html" }
       ]
     },
     {
@@ -775,7 +775,7 @@
       "pdf_url": "pdfs/2024-oopsla-linking-actris.pdf",
       "other_urls": [
         { "name": "Artifact", "url": "https://zenodo.org/records/13599952" },
-        { "name": "website", "url": "https://iris-project.org/actris" },
+        { "name": "Website", "url": "https://iris-project.org/actris" },
       ]
     },
     {
@@ -789,7 +789,7 @@
       "pdf_url": "pdfs/2024-oopsla-multris.pdf",
       "other_urls": [
         { "name": "Artifact", "url": "https://zenodo.org/records/13380561" },
-        { "name": "website", "url": "https://iris-project.org/actris" },
+        { "name": "Website", "url": "https://iris-project.org/actris" },
       ]
     },
     {
@@ -906,7 +906,7 @@
       "where_published": "In PLDI 2024: ACM SIGPLAN International Conference on Programming Language Design and Implementation",
       "pdf_url": "pdfs/2024-pldi-quiver.pdf",
       "other_urls": [
-	{ "name": "website", "url": "https://plv.mpi-sws.org/quiver" }
+	{ "name": "Website", "url": "https://plv.mpi-sws.org/quiver" }
       ],
       "awards": [ "PLDI 2024 Distinguished Artifact Award" ]
     },
@@ -922,7 +922,7 @@
       "where_published": "In PLDI 2024: ACM SIGPLAN International Conference on Programming Language Design and Implementation",
       "pdf_url": "pdfs/2024-pldi-refinedrust.pdf",
       "other_urls": [
-	{ "name": "website", "url": "https://plv.mpi-sws.org/refinedrust" }
+	{ "name": "Website", "url": "https://plv.mpi-sws.org/refinedrust" }
       ]
     },
     {
@@ -995,7 +995,7 @@
       "other_urls": [
         { "name": "Rocq development", "url": "https://github.com/julesjacobs/dlf-actris" },
         { "name": "Artifact", "url": "https://apndx.org/pub/icnp/" },
-	{ "name": "website", "url": "https://iris-project.org/actris" }
+	{ "name": "Website", "url": "https://iris-project.org/actris" }
       ]
     },
     {
@@ -1160,7 +1160,7 @@
       "pdf_url": "pdfs/2023-oopsla-melocoton.pdf",
       "other_urls": [
         { "name": "Rocq development", "url": "https://github.com/logsem/melocoton" },
-        { "name": "website", "url": "https://melocoton-project.github.io/" },
+        { "name": "Website", "url": "https://melocoton-project.github.io/" },
         { "name": "Artifact", "url": "https://zenodo.org/records/8331210" },
       ]
     },
@@ -1234,7 +1234,7 @@
       "other_urls": [
         { "name": "Artifact", "url": "https://zenodo.org/record/8121688" },
         { "name": "Rocq development", "url": "https://github.com/logsem/aneris" },
-	{ "name": "website", "url": "https://iris-project.org/aneris" }
+	{ "name": "Website", "url": "https://iris-project.org/aneris" }
       ]
     },
     {
@@ -1249,7 +1249,7 @@
       "other_urls": [
         { "name": "Artifact", "url": "https://apndx.org/pub/mpy9/" },
         { "name": "Rocq development", "url": "https://github.com/julesjacobs/miniactris" },
-	{ "name": "website", "url": "https://iris-project.org/actris" }
+	{ "name": "Website", "url": "https://iris-project.org/actris" }
       ]
     },
     {
@@ -1265,7 +1265,7 @@
       "other_urls": [
         { "name": "[preprint] .pdf", "url": "pdfs/2023-ecoop-crdts.pdf" },
         { "name": "Rocq development", "url": "https://doi.org/10.5281/zenodo.7717100" },
-	{ "name": "website", "url": "https://iris-project.org/aneris" }
+	{ "name": "Website", "url": "https://iris-project.org/aneris" }
       ]
     },
     {
@@ -1453,7 +1453,7 @@
       "other_urls": [
         { "name": "[preprint] .pdf", "url": "pdfs/2022-oopsla-crdts.pdf" },
         { "name": "Rocq development", "url": "https://doi.org/10.5281/zenodo.7055010" },
-	{ "name": "website", "url": "https://iris-project.org/aneris" }
+	{ "name": "Website", "url": "https://iris-project.org/aneris" }
       ]
     },
     {
@@ -1533,7 +1533,7 @@
       "pdf_url": "https://www.mpi-sws.org/~dreyer/papers/compass/paper.pdf",
       "other_urls": [
         { "name": "Rocq development", "url": "https://gitlab.mpi-sws.org/iris/gpfsl/-/tree/ci/compass" },
-	{ "name": "website", "url": "https://plv.mpi-sws.org/compass" }
+	{ "name": "Website", "url": "https://plv.mpi-sws.org/compass" }
       ]
     },
     {
@@ -1607,7 +1607,7 @@
       "pdf_url": "pdfs/2022-lmcs-actris2-final.pdf",
       "other_urls": [
         { "name": "Rocq development", "url": "https://gitlab.mpi-sws.org/iris/actris" },
-	{ "name": "website", "url": "https://iris-project.org/actris" }
+	{ "name": "Website", "url": "https://iris-project.org/actris" }
       ]
     },
     {
@@ -1745,7 +1745,7 @@
       "where_published": "In ICFP 2021: ACM SIGPLAN International Conference on Functional Programming",
       "pdf_url": "https://plv.mpi-sws.org/rustbelt/ghostcell/paper.pdf",
       "other_urls": [
-        { "name": "website with Rust and Rocq development", "url": "https://plv.mpi-sws.org/rustbelt/ghostcell/" }
+        { "name": "Website with Rust and Rocq development", "url": "https://plv.mpi-sws.org/rustbelt/ghostcell/" }
       ]
     },
     {
@@ -1776,7 +1776,7 @@
       "where_published": "In LMCS 2021: Logical Methods in Computer Science",
       "pdf_url": "pdfs/2021-lmcs-reloc-reloaded-final.pdf",
       "other_urls": [
-        { "name": "website", "url": "https://iris-project.org/reloc/" },
+        { "name": "Website", "url": "https://iris-project.org/reloc/" },
         { "name": "Rocq development", "url": "https://gitlab.mpi-sws.org/iris/reloc" }
       ]
     },
@@ -1811,7 +1811,7 @@
       "awards": [ "PLDI 2021 Distinguished Paper Award", "PLDI 2021 Distinguished Artifact Award" ],
       "pdf_url": "https://plv.mpi-sws.org/refinedc/paper.pdf",
       "other_urls": [
-        { "name": "website", "url": "https://plv.mpi-sws.org/refinedc/" },
+        { "name": "Website", "url": "https://plv.mpi-sws.org/refinedc/" },
         { "name": "Rocq development", "url": "https://gitlab.mpi-sws.org/iris/refinedc" },
 	{ "name": "Artifact and appendix", "url": "https://doi.org/10.5281/zenodo.4646747" }
       ]
@@ -1830,7 +1830,7 @@
       "where_published": "In PLDI 2021: ACM SIGPLAN Conference on Programming Language Design and Implementation",
       "pdf_url": "https://iris-project.org/pdfs/2021-pldi-transfinite-iris-final.pdf",
       "other_urls": [
-        { "name": "website", "url": "https://iris-project.org/transfinite-iris/" },
+        { "name": "Website", "url": "https://iris-project.org/transfinite-iris/" },
         { "name": "Rocq development", "url": "https://gitlab.mpi-sws.org/iris/transfinite" }
       ]
     },
@@ -1911,7 +1911,7 @@
       "other_urls": [
         { "name": "technical appendix", "url": "pdfs/2021-popl-ccddb-appendix.pdf" },
         { "name": "Rocq development", "url": "https://zenodo.org/record/4066608" },
-	{ "name": "website", "url": "https://iris-project.org/aneris" }
+	{ "name": "Website", "url": "https://iris-project.org/aneris" }
       ]
     },
     {
@@ -1975,7 +1975,7 @@
       "awards": [ "CPP 2021 Distinguished Paper Award" ],
       "other_urls": [
         { "name": "Rocq development", "url": "https://gitlab.mpi-sws.org/iris/actris" },
-	{ "name": "website", "url": "https://iris-project.org/actris" }
+	{ "name": "Website", "url": "https://iris-project.org/actris" }
       ]
     },
     {
@@ -2006,7 +2006,7 @@
       "pdf_url": "pdfs/2020-icfp-dot-final.pdf",
       "other_urls": [
         { "name": "Rocq development", "url": "https://github.com/Blaisorblade/dot-iris" },
-        { "name": "website", "url": "https://dot-iris.github.io/" }
+        { "name": "Website", "url": "https://dot-iris.github.io/" }
       ]
     },
     {
@@ -2039,7 +2039,7 @@
       "other_urls": [
         { "name": "technical appendix", "url": "pdfs/2020-esop-aneris-final-appendix.pdf" },
         { "name": "Rocq development", "url": "artifacts/2020-esop-aneris.tar.gz" },
-	{ "name": "website", "url": "https://iris-project.org/aneris" }
+	{ "name": "Website", "url": "https://iris-project.org/aneris" }
       ]
     },
     {
@@ -2054,7 +2054,7 @@
       "dblp_url": "https://dblp.uni-trier.de/rec/journals/pacmpl/DangJKD20.html",
       "pdf_url": "https://plv.mpi-sws.org/rustbelt/rbrlx/paper.pdf",
       "other_urls": [
-        { "name": "website", "url": "https://plv.mpi-sws.org/rustbelt/rbrlx/" }
+        { "name": "Website", "url": "https://plv.mpi-sws.org/rustbelt/rbrlx/" }
       ]
     },
     {
@@ -2083,7 +2083,7 @@
       "pdf_url": "pdfs/2020-popl-actris-final.pdf",
       "other_urls": [
         { "name": "Rocq development", "url": "https://gitlab.mpi-sws.org/iris/actris/" },
-	{ "name": "website", "url": "https://iris-project.org/actris" }
+	{ "name": "Website", "url": "https://iris-project.org/actris" }
       ]
     },
     {
@@ -2101,7 +2101,7 @@
       "dblp_url": "https://dblp.uni-trier.de/rec/journals/pacmpl/JungLPRTDJ20.html",
       "pdf_url": "https://plv.mpi-sws.org/prophecies/paper.pdf",
       "other_urls": [
-        { "name": "website", "url": "https://plv.mpi-sws.org/prophecies/" },
+        { "name": "Website", "url": "https://plv.mpi-sws.org/prophecies/" },
         { "name": "video", "url": "https://youtu.be/6Xhhasl50YU" }
       ]
     },
@@ -2170,7 +2170,7 @@
       "pdf_url": "pdfs/2019-esop-c.pdf",
       "other_urls": [
         { "name": "Rocq development", "url": "https://gitlab.mpi-sws.org/iris/c" },
-        { "name": "website", "url": "https://cs.ru.nl/~dfrumin/wpc/" },
+        { "name": "Website", "url": "https://cs.ru.nl/~dfrumin/wpc/" },
         { "name": "slides", "url": "https://cs.ru.nl/~dfrumin/wpc/esop-talk.pdf" }
       ]
     },
@@ -2201,7 +2201,7 @@
       "pdf_url": "pdfs/2019-popl-iron-final.pdf",
       "other_urls": [
         { "name": "Rocq development", "url": "https://gitlab.mpi-sws.org/iris/iron" },
-        { "name": "website", "url": "iron/" }
+        { "name": "Website", "url": "iron/" }
       ]
     },
     {
@@ -2253,7 +2253,7 @@
       "dblp_url": "https://dblp.uni-trier.de/rec/journals/pacmpl/KrebbersJ0TKTCD18.html",
       "pdf_url": "pdfs/2018-icfp-mosel-final.pdf",
       "other_urls": [
-        { "name": "website", "url": "mosel/" }
+        { "name": "Website", "url": "mosel/" }
       ]
     },
     {
@@ -2270,7 +2270,7 @@
       "dblp_url": "https://dblp.uni-trier.de/rec/journals/pacmpl/KaiserZKRD18.html",
       "pdf_url": "pdfs/2018-icfp-mtac2-final.pdf",
       "other_urls": [
-        { "name": "website", "url": "https://github.com/Mtac2/Mtac2" }
+        { "name": "Website", "url": "https://github.com/Mtac2/Mtac2" }
       ]
     },
     {
@@ -2284,7 +2284,7 @@
       "dblp_url": "https://dblp.uni-trier.de/rec/conf/lics/FruminKB18.html",
       "pdf_url": "pdfs/2018-lics-reloc-final.pdf",
       "other_urls": [
-        { "name": "website", "url": "https://iris-project.org/reloc/" },
+        { "name": "Website", "url": "https://iris-project.org/reloc/" },
         { "name": "Rocq development", "url": "https://gitlab.mpi-sws.org/dfrumin/logrel-conc" },
         { "name": "slides", "url": "https://cs.ru.nl/~dfrumin/pdf/t/reloc-lics.pdf" }
       ]
@@ -2301,7 +2301,7 @@
       "dblp_url": "https://dblp.uni-trier.de/rec/journals/pacmpl/0002JKD18.html",
       "pdf_url": "https://plv.mpi-sws.org/rustbelt/popl18/paper.pdf",
       "other_urls": [
-        { "name": "website", "url": "https://plv.mpi-sws.org/rustbelt/popl18/" }
+        { "name": "Website", "url": "https://plv.mpi-sws.org/rustbelt/popl18/" }
       ]
     },
     {
@@ -2360,7 +2360,7 @@
       "dblp_url": "https://dblp.uni-trier.de/rec/conf/ecoop/KaiserDDLV17.html",
       "pdf_url": "https://drops.dagstuhl.de/opus/volltexte/2017/7275/pdf/LIPIcs-ECOOP-2017-17.pdf",
       "other_urls": [
-        { "name": "website", "url": "https://plv.mpi-sws.org/igps" }
+        { "name": "Website", "url": "https://plv.mpi-sws.org/igps" }
       ]
     },
     {
@@ -2374,7 +2374,7 @@
       "dblp_url": "https://dblp.uni-trier.de/rec/conf/esop/TassarottiJ017.html",
       "pdf_url": "pdfs/2017-esop-refinement-final.pdf",
       "other_urls": [
-        { "name": "website", "url": "https://www.cs.cmu.edu/~jtassaro/papers/iris-refinement/index.html" },
+        { "name": "Website", "url": "https://www.cs.cmu.edu/~jtassaro/papers/iris-refinement/index.html" },
         { "name": "arXiv", "url": "https://arxiv.org/abs/1701.05888" }
       ]
     },
@@ -2602,7 +2602,7 @@
       "description": "Radboud University Nijmegen, March 2021",
       "pdf_url": "https://groupoid.moe/pdf/thesis.pdf",
       "other_urls": [
-        { "name": "website", "url": "https://groupoid.moe/thesis.html" }
+        { "name": "Website", "url": "https://groupoid.moe/thesis.html" }
       ]
     },
     {
@@ -2613,7 +2613,7 @@
       "dblp_url": "https://dblp.uni-trier.de/rec/phd/dnb/Jung20.html",
       "pdf_url": "https://people.mpi-sws.org/~jung/phd/thesis-screen.pdf",
       "other_urls": [
-        { "name": "website", "url": "https://people.mpi-sws.org/~jung/thesis.html" }
+        { "name": "Website", "url": "https://people.mpi-sws.org/~jung/thesis.html" }
       ]
     },
     {
