@@ -1,6 +1,17 @@
 {
   "publications": [
     {
+      "title": "Decoupling Liveness Obligations from Threads in the Lantana Concurrent Separation Logic",
+      "authors": [
+        "Dongjae Lee", "M. Frans Kaashoek", "Nickolai Zeldovich", "Joseph Tassarotti"
+      ],
+      "where_published": "In POPL 2027: ACM SIGPLAN Symposium on Principles of Programming Languages",
+      "pdf_url": "pdfs/2027-popl-lantana.pdf",
+      "other_urls": [
+        { "name": "Artifact", "url": "https://zenodo.org/records/24544172" }
+      ]
+    },
+    {
       "title": "Mosaic: From Language Fragments to Program Logics",
       "authors": [
         "Max Vistrup", "Klaus Kraßnitzer", "Michael Sammler", "Ralf Jung"
