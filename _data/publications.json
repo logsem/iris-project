@@ -1,6 +1,17 @@
 {
   "publications": [
     {
+      "title": "Mosaic: From Language Fragments to Program Logics",
+      "authors": [
+        "Max Vistrup", "Klaus Kraßnitzer", "Michael Sammler", "Ralf Jung"
+      ],
+      "where_published": "In POPL 2027: ACM SIGPLAN Symposium on Principles of Programming Languages",
+      "pdf_url": "pdfs/2027-popl-mosaic.pdf",
+      "other_urls": [
+        { "name": "Website", "url": "https://plf.inf.ethz.ch/research/popl27-mosaic.html" }
+      ]
+    },
+    {
       "title": "Bringing Foundational Verification to Real-World Rust Code",
       "authors": [
 	  "Lennard Gäher",
