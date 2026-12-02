@@ -1,6 +1,17 @@
 {
   "publications": [
     {
+      "title": "Type-Directed Specification of ABIs for WebAssembly",
+      "authors": [
+         "Bianna Marshall", "Ryan Doenges", "Mathias Pedersen", "Elan Semenova", "Owen Duckham", "Lars Birkedal", "Amal Ahmed"
+      ],
+      "where_published": "In POPL 2027: ACM SIGPLAN Symposium on Principles of Programming Languages",
+      "pdf_url": "pdfs/2027-popl-type-directed-spec-of-abis-for-wasm.pdf",
+      "other_urls": [
+        { "name": "Artifact", "url": "https://zenodo.org/records/23196355" }
+      ]
+    },
+    {
       "title": "Decoupling Liveness Obligations from Threads in the Lantana Concurrent Separation Logic",
       "authors": [
         "Dongjae Lee", "M. Frans Kaashoek", "Nickolai Zeldovich", "Joseph Tassarotti"
