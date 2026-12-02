@@ -1,6 +1,17 @@
 {
   "publications": [
     {
+      "title": "Yarrow: Reconciling Effect Handlers and Region-Based Memory Management",
+      "authors": [
+         "Anders Alnor Mathiasen", "Amin Timany", "Lars Birkedal"
+      ],
+      "where_published": "In POPL 2027: ACM SIGPLAN Symposium on Principles of Programming Languages",
+      "pdf_url": "pdfs/2027-popl-yarrow.pdf",
+      "other_urls": [
+        { "name": "Artifact", "url": "https://zenodo.org/records/21497480" }
+      ]
+    },
+    {
       "title": "Type-Directed Specification of ABIs for WebAssembly",
       "authors": [
          "Bianna Marshall", "Ryan Doenges", "Mathias Pedersen", "Elan Semenova", "Owen Duckham", "Lars Birkedal", "Amal Ahmed"
