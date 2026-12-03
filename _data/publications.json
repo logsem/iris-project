@@ -26,7 +26,7 @@
     {
       "title": "Type-Directed Specification of ABIs for WebAssembly",
       "authors": [
-         "Bianna Marshall", "Ryan Doenges", "Mathias Pedersen", "Elan Semenova", "Owen Duckham", "Lars Birkedal", "Amal Ahmed"
+         "Brianna Marshall", "Ryan Doenges", "Mathias Pedersen", "Elan Semenova", "Owen Duckham", "Lars Birkedal", "Amal Ahmed"
       ],
       "where_published": "In POPL 2027: ACM SIGPLAN Symposium on Principles of Programming Languages",
       "pdf_url": "pdfs/2027-popl-type-directed-spec-of-abis-for-wasm.pdf",
