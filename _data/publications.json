@@ -1,6 +1,18 @@
 {
   "publications": [
     {
+      "title": "Reasoning about Relaxed Memory with Strict Snapshots",
+      "authors": [
+        "Sunho Park", "Jaewoo Kim", "Jeho Yeon", "Jeehoon Kang"
+      ],
+      "where_published": "In POPL 2027: ACM SIGPLAN Symposium on Principles of Programming Languages",
+      "pdf_url": "pdfs/2027-popl-strict-snapshot.pdf",
+      "other_urls": [
+        { "name": "Rocq development", "url": "https://github.com/kaist-cp/relaxed-memory-separation-logic/tree/popl27" },
+        { "name": "Artifact", "url": "https://zenodo.org/records/24336378" }
+      ]
+    },
+    {
       "title": "Yarrow: Reconciling Effect Handlers and Region-Based Memory Management",
       "authors": [
          "Anders Alnor Mathiasen", "Amin Timany", "Lars Birkedal"
