@@ -1,6 +1,19 @@
 {
   "publications": [
     {
+      "title": "Building Extensible Program Logics through Effect Handlers",
+      "authors": [
+        "Zichen Zhang", "Simon Oddershede Gregersen", "Joseph Tassarotti"
+      ],
+      "where_published": "In POPL 2027: ACM SIGPLAN Symposium on Principles of Programming Languages",
+      "pdf_url": "pdfs/2027-popl-ficus.pdf",
+      "other_urls": [
+        { "name": "Extended version", "url": "https://arxiv.org/abs/2607.12642"},
+        { "name": "Rocq development", "url": "https://github.com/u8cat/ficus"},
+        { "name": "Artifact", "url": "https://zenodo.org/records/24397939"}
+      ]
+    },
+    {
       "title": "Reasoning about Relaxed Memory with Strict Snapshots",
       "authors": [
         "Sunho Park", "Jaewoo Kim", "Jeho Yeon", "Jeehoon Kang"
