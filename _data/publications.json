@@ -1,6 +1,19 @@
 {
   "publications": [
     {
+      "title": "Multi-Language Program Logics",
+      "authors": [
+        "Alexander Loitzl", "Niklas Mück", "Michael Sammler"
+      ],
+      "where_published": "In POPL 2027: ACM SIGPLAN Symposium on Principles of Programming Languages",
+      "pdf_url": "pdfs/2027-popl-hotpot.pdf",
+      "other_urls": [
+        { "name": "Extended version", "url": "https://arxiv.org/abs/2609.32877"},
+        { "name": "Rocq development", "url": "https://gitlab.mpi-sws.org/iris/dimsum"},
+        { "name": "Artifact", "url": "https://zenodo.org/records/23208311"}
+      ]
+    },
+    {
       "title": "Building Extensible Program Logics through Effect Handlers",
       "authors": [
         "Zichen Zhang", "Simon Oddershede Gregersen", "Joseph Tassarotti"
