@@ -2838,7 +2838,7 @@
       ],
       "description": "At CoqPL 2017: The Third International Workshop on Coq for Programming Languages, Paris, France",
       "other_urls": [
-        { "name": "abstract", "url": "https://lirias.kuleuven.be/bitstream/123456789/555709/1/CoqPL.pdf" },
+        { "name": "abstract", "url": "https://lirias.kuleuven.be/1656670?&lang=en" },
         { "name": "Rocq development", "url": "https://gitlab.mpi-sws.org/iris/examples/tree/master/theories/logrel" }
       ]
     },
